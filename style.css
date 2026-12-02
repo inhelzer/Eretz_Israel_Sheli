@@ -44,3 +44,8 @@ body{background:#fff}.image-wrap{background:#f9f0d9}
 .research-game{font-family:'Reisinger Yonatan',serif}
 
 .student-frame{border:1px solid #222}
+
+.site-banner{background:#efe3cc url('assets/research-table-banner.png') center center / cover no-repeat;min-height:clamp(230px,40vw,500px);display:grid;place-items:center;padding:24px}
+.site-banner::before{display:none}.site-banner h1{color:#283b3b;text-shadow:0 1px 8px #f5e8d8aa}
+#themes-dialog{width:min(900px,94vw);max-height:90dvh}#themes-dialog .themes-pages img{display:block;width:100%;height:auto}#themes-dialog .themes-pages img+img{border-top:1px solid #ddd}
+@media(max-width:600px){.site-banner{min-height:220px}.site-banner h1{font-size:clamp(2.5rem,9vw,3.2rem)}}

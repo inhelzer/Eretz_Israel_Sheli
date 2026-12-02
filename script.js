@@ -55,3 +55,15 @@ researchButtons.forEach(button => button.addEventListener('click', () => {
 researchPrevious.addEventListener('click', () => { if (researchPage > 1) { researchPage--; renderResearchPage(); } });
 researchNext.addEventListener('click', () => { if (researchPage < researchTotal) { researchPage++; renderResearchPage(); } });
 renderResearchPage();
+
+const themesDialog = document.querySelector('#themes-dialog');
+const themesOpen = document.querySelector('#themes-open');
+themesOpen.addEventListener('click', event => {
+  event.preventDefault();
+  themesDialog.showModal();
+  document.body.classList.add('modal-open');
+  themesDialog.scrollTo({top: 0, behavior: 'instant'});
+});
+themesDialog.querySelector('.close').addEventListener('click', () => themesDialog.close());
+themesDialog.addEventListener('click', event => { if (event.target === themesDialog) themesDialog.close(); });
+themesDialog.addEventListener('close', () => { document.body.classList.remove('modal-open'); themesOpen.focus(); });
